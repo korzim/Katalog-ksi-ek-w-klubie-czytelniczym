@@ -1,0 +1,4 @@
+*.o
+*.exe
+katalog
+.DS_Store
