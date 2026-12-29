@@ -19,4 +19,5 @@ typedef struct ksiazka{
 
 } Ksiazka;
 
+Ksiazka* dodaj_ksiazke(int id, const char *tytul, const char *autor, const char *gatunek);
 #endif
